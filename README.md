@@ -15,6 +15,7 @@ Daily java solutions for dsa
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0231-power-of-two](https://github.com/mahesh-06-hub/DSA/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/mahesh-06-hub/DSA/tree/main/0268-missing-number/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -23,6 +24,7 @@ Daily java solutions for dsa
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0231-power-of-two](https://github.com/mahesh-06-hub/DSA/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/mahesh-06-hub/DSA/tree/main/0268-missing-number/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -36,4 +38,8 @@ Daily java solutions for dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/mahesh-06-hub/DSA/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0231-power-of-two](https://github.com/mahesh-06-hub/DSA/tree/main/0231-power-of-two/) | Easy |
 <!---LeetCode Topics End-->
