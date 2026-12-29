@@ -1,0 +1,28 @@
+import java.util.*;
+public class Main{
+    public static void main(String [] args){
+        Scanner in=new Scanner(System.in);
+        int t=in.nextInt();
+        while(t>0){
+            // System.out.println("case "+(t-(t-1)));
+            int n=in.nextInt();
+            ArrayList<Integer> arr=new ArrayList<>();
+            for(int i=0;i<n;i++){
+                arr.add(in.nextInt());
+            }
+            HashSet<Integer> s=new HashSet<>();
+            for(int i=0;i<n;i++){
+                int j=n-1;
+                while(i<=j){
+                    int temp=arr.get(i)+arr.get(j);
+                    if(  (arr.contains(temp)) ){
+                       s.add(temp);
+                    }
+                    j--;
+                }
+            }
+            System.out.println(s.size());
+            t--;
+        }
+    }
+}
